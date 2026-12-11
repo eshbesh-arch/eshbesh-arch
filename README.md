@@ -10,6 +10,8 @@
 </p>
 </div>
 ---
+</div>
+---
 👩‍💻 Who I Am
 ```ts
 const esha = {
