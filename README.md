@@ -15,7 +15,7 @@
 </div>
 <table>
   <tr>
-    <td><strong>🎓 Title</strong></td>
+    <td><strong>🎓 Position</strong></td>
     <td>Computer Science Student</td>
   </tr>
   <tr>
