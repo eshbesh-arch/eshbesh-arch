@@ -11,7 +11,7 @@
 </div>
 ---
 <div align="center">
-# 👩🏻‍💻 WHO I AM
+👩🏻‍💻 Little About Me 
 A little introduction
 </div>
 <table>
