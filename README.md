@@ -12,7 +12,6 @@
 ---
 <div align="center">
 👩🏻‍💻 Little About Me 
-A little introduction
 </div>
 <table>
   <tr>
