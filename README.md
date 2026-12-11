@@ -10,27 +10,55 @@
 </p>
 </div>
 ---
+<div align="center">
+👩‍💻 WHO I AM
+A little introduction
 </div>
----
-👩‍💻 Who I Am
-```ts
-const esha = {
-  title: "Computer Science Student",
-  stack: {
-    languages: ["JavaScript", "Python", "Java", "C", "C++", "PHP"],
-    frontend: ["HTML5", "CSS3", "JavaScript DOM", "React.js", "Next.js"],
-    backend: ["Node.js", "Express.js", "PHP", "Flask", "Django"],
-    databases: ["MongoDB", "MySQL"],
-    aiAndML: ["AI API Integration", "Google Gemini API", "Machine Learning", "NLP"],
-    tools: ["Git", "GitHub", "VS Code", "PyCharm"],
-    cloud: ["Vercel"]
-  },
-  launchedProjects: ["StudyMate Australia", "GreenPlantNursery"],
-  certifications: [],
-  status: "Learning, building, and growing",
-  openTo: []
-};
-```
+<table>
+  <tr>
+    <td><strong>🎓 Title</strong></td>
+    <td>Computer Science Student</td>
+  </tr>
+  <tr>
+    <td><strong>💻 Languages</strong></td>
+    <td>JavaScript · Python · Java · C · C++ · PHP</td>
+  </tr>
+  <tr>
+    <td><strong>🎨 Frontend</strong></td>
+    <td>HTML5 · CSS3 · JavaScript DOM · React.js · Next.js</td>
+  </tr>
+  <tr>
+    <td><strong>⚙️ Backend</strong></td>
+    <td>Node.js · Express.js · PHP · Flask · Django</td>
+  </tr>
+  <tr>
+    <td><strong>🗄️ Databases</strong></td>
+    <td>MongoDB · MySQL</td>
+  </tr>
+  <tr>
+    <td><strong>🤖 AI &amp; Machine Learning</strong></td>
+    <td>AI API Integration · Google Gemini API · Machine Learning · NLP</td>
+  </tr>
+  <tr>
+    <td><strong>🛠️ Tools</strong></td>
+    <td>Git · GitHub · VS Code · PyCharm</td>
+  </tr>
+  <tr>
+    <td><strong>☁️ Cloud</strong></td>
+    <td>Vercel</td>
+  </tr>
+  <tr>
+    <td><strong>🚀 Projects</strong></td>
+    <td>StudyMate Australia · GreenPlantNursery</td>
+  </tr>
+  <tr>
+    <td><strong>🌱 Currently</strong></td>
+    <td>Learning, building, and growing</td>
+  </tr>
+</table>
+<div align="center">
+Curious by nature, always learning, and excited to build things that make a difference.
+</div>
 🚀 Featured Projects
 🎓 StudyMate Australia
 A web platform that helps prospective international students research and prepare for studying in Australia. It brings university discovery, scholarship matching, admissions support, community insights, and city-lifestyle information together in one place.
@@ -109,7 +137,6 @@ Tools & Cloud
   <img src="https://img.shields.io/badge/PyCharm-878E5A?style=for-the-badge&logo=pycharm&logoColor=FAD1D8" />
   <img src="https://img.shields.io/badge/Vercel-878E5A?style=for-the-badge&logo=vercel&logoColor=FAD1D8" />
 </p>
----
 ---
 🤝 Connect With Me
 <p align="center">
